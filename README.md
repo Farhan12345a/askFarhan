@@ -1,10 +1,3 @@
----
-title: askfarhan
-app_file: app.py
-sdk: gradio
-sdk_version: 5.49.1
----
-
 # AskFarhan (Beta Version)
 
 A small **Gradio** chat app that answers questions **as Farhan**, using **retrieval (RAG)** over local notes plus a curated FAQ. Intended for recruiters and curious visitors (e.g. from LinkedIn).
