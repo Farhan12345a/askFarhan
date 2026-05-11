@@ -1,0 +1,11 @@
+GitHub highlights — included in semantic search; update with your real README excerpts.
+
+Profile: https://github.com/Farhan12345a
+
+## startup-valuation-multiagent (illustrative dummy block)
+Stack: Python, ChromaDB, Modal, Gradio, OpenAI APIs
+What I built: Multi-agent workflow for exploring valuation gaps vs public comparables; planner + tool-calling loop; RAG over ingested fundamentals; simple UI for iterating on scenarios.
+
+## ops-snippets (illustrative dummy block)
+Stack: Python, Terraform snippets, shell
+What I built: Personal toolbox for repeat infra tasks (VPC peering notes, Vault admin curl patterns, Kinesis debugging checklist)—not production libraries, but captures patterns used on the job.

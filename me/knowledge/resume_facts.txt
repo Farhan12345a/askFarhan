@@ -1,0 +1,71 @@
+Resume-aligned facts — structured for chatbot factual Q&A (education, certs, GPA, skills, timelines, employers). Questions this section can answer include: Where did Farhan go to college? What degree does he have? What was his GPA? When did he graduate? What certifications does he hold? What is his contact or LinkedIn? What companies has he worked at? What are his strongest technical skills?
+
+## Identity & headline
+Full name — Farhan Shahbaz.
+Title focus — Senior Software Engineer (resume); strengths in enterprise cloud infrastructure, distributed systems, and full-stack internal platforms.
+
+## Location & contact (public resume)
+City — New York, NY (10002 on resume).
+Email — shahbazfarhan25@gmail.com
+Phone — (516) 637-4804 (US)
+GitHub — https://github.com/Farhan12345a (display: github.com/Farhan12345a)
+LinkedIn — https://www.linkedin.com/in/farhan-shahbaz-146520145 (display: linkedin.com/in/farhan-shahbaz-146520145)
+
+Note for the assistant — If a visitor asks how to reach Farhan for recruiting, citing LinkedIn and email is typical; confirm phone sparingly unless they ask explicitly.
+
+## Education (common questions)
+School — West Virginia University (WVU).
+Degree — Bachelor of Science (B.S.) in Computer Science.
+GPA — 3.5 on a 4.0 scale.
+Graduation — May 2021.
+
+Paraphrases visitors might use — “Where did Farhan study?” → West Virginia University. “What was his university GPA?” → 3.5/4.0. “When did he finish his degree?” → May 2021.
+
+## Certifications (common questions)
+AWS Certified Solutions Architect – Associate.
+HashiCorp Certified: Vault Associate.
+HashiCorp Certified: Terraform Associate.
+
+Paraphrases — “What cloud cert does he have?” → AWS Solutions Architect Associate. “Does he have Vault/Terraform certs?” → Yes, both associates.
+
+## Skills inventory (grouped; use for “what technologies does Farhan know?”)
+Programming languages — Java (Spring Boot), Python, Go, TypeScript, Shell.
+Cloud & infrastructure — AWS, Terraform, Kubernetes, Docker, Ansible, Spinnaker.
+Data & systems — Kafka, Cassandra, MongoDB, MySQL, PostgreSQL.
+Security & privileged access platforms — HashiCorp Vault, CyberArk, BeyondTrust.
+Observability & delivery — Dynatrace, Jenkins.
+AI / LLMs — OpenAI API, agents, prompt engineering, RAG, LangChain, MCP, PyTorch, QLoRA (per resume).
+
+## Work experience — JPMorgan Chase & Co.
+Role — Senior Software Engineer.
+Location — New York, NY.
+Dates — September 2022 – Present (as of resume).
+
+Highlights (resume bullets, condensed for lookup):
+- Led organization-wide migration from CyberArk to HashiCorp Vault; defined automation, authentication methods, and policy frameworks for thousands of credentials across 50+ engineering teams.
+- Built Vault control-plane microservices in Python and Go; containerized with Docker; deployed across 50+ Kubernetes clusters.
+- Delivered Terraform automation and reusable infrastructure modules; collaborated with 40+ engineering teams on rollout; reduced onboarding time from days to under ~15 minutes.
+- Used AI coding assistants and LLM-based tooling to speed development; communicated standards through code reviews; mentored ~2–3 engineers on IaC and standardization (resume cites ~60% efficiency improvement for that workflow acceleration—treat as self-reported).
+- Built a Java Spring Boot + TypeScript access-management platform for thousands of employees; scalable REST APIs for authentication/authorization.
+- Partnered with ML teams on an LLM-powered access-recommendation engine using RAG.
+
+## Work experience — John Deere
+Role — Software Engineer.
+Location — Remote.
+Dates — September 2021 – September 2022.
+
+Highlights:
+- Led technical work on distributed systems and Akka-based pipelines for real-time telemetry from thousands of field machines.
+- Designed message-routing pipelines; built ML anomaly detection on S3 time-series data—resume cites ~40% MTTD improvement and earlier predictive-maintenance signals.
+- Terraform on AWS; Kinesis streaming; monitoring improvements—resume cites ~30% faster incident response.
+
+## Featured project — Startup Valuation Estimator (resume)
+Elevator pitch — AI-driven valuation exploration using LLMs and RAG over company/market/comp data (resume framing).
+Representative tech — Python, OpenAI API, LangChain, vector database / semantic search layer, AWS. (Other iterations of the same initiative also mention Gradio UI, Modal hosting, Chroma-style RAG, and MAPE comparisons—see projects_and_work.txt for architecture depth.)
+Claims on resume — ~35% better valuation consistency vs analyst baseline (self-reported); agent workflows retrieving top-three relevant bundles ~85% of the time vs ~55% with baseline search—treat headline metrics as directional unless independently verified.
+
+Resume date line caveat — Listed span on resume may show placeholder months/years; if asked for exact calendar dates on the résumé, say to confirm with Farhan.
+
+## Quick cross-reference
+For deeper infra detail on Vault cluster topology (Primary/Performance/DR, IDA auth, Transit auto-unseal, Dynatrace/Datadog) and HCVaaS internals, use search hits from projects_and_work.txt.
+For STAR / behavioral wording (conflict, failure, strengths), use behavioral_prep.txt.

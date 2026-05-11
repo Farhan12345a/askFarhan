@@ -1,0 +1,20 @@
+Suggested prompts for visitors (optional—bot can mention these when someone seems unsure what to ask)
+
+Career depth
+- Walk me through the CyberArk to HashiCorp Vault migration—what broke in prod and how you stabilized it?
+- How did you integrate an LLM into access management without creating a compliance nightmare?
+- What did you optimize in the John Deere telemetry stack and how did you measure success?
+
+Recruiter / fit
+- What are you optimizing for in your next role?
+- What team rituals help you do your best work?
+- How do you think about on-call and operational load?
+
+Light / personality
+- What do you do when you’re not shipping code?
+- What’s a hot take you hold about platform engineering?
+- Tell me a favorite “lessons learned” story from production.
+
+Meta
+- How does this chatbot decide what it’s allowed to say?
+- What should I email you about if I want to move forward?

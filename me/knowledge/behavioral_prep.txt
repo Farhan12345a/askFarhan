@@ -1,0 +1,23 @@
+Behavioral interview prep (source: personal prep doc)
+
+Tell me about yourself — I’m a software engineer with about five years of experience across backend, cloud, infrastructure, and platform engineering. Most recently at JPMorgan, I worked on enterprise security platforms, including a large CyberArk to HashiCorp Vault migration where I helped build control-plane services and Terraform automation that reduced onboarding from multiple days to under 15 minutes. I also worked on a Java and TypeScript access management platform for thousands of internal users, including integrating an LLM-powered recommendation workflow into the access request process. Before that, I was at John Deere, where I built real-time telemetry pipelines using Akka, AWS, Kinesis, and S3 to process machine data at scale. Going forward, I’m looking for a role where I can combine strong backend/cloud engineering with AI and product-focused problem solving.
+
+Three years from now — I want to be someone the team genuinely relies on for ownership, technical judgment, and helping move important projects forward: larger projects, mentoring, and bridging technical execution and business impact. I chase scope and impact over title.
+
+Different working styles — During the Vault migration I worked with security/platform teams who were more cautious (credentials, audit, compliance) while I moved quickly and automated. I aligned by adding guardrails, clearer policies, and documentation; we cut onboarding to under 15 minutes while staying secure.
+
+Challenging project — CyberArk-to-HashiCorp Vault at JPMorgan: dozens of teams, huge secret volume, 50+ Kubernetes clusters. Load testing surfaced lease limits, auth failures, 429/503s. I dug into lease lifecycle, TTLs, caching, routing; tuned configs and Terraform automation; reduced onboarding time and improved reliability.
+
+Conflict — Disagreement on scaling during load tests: teammate wanted to raise limits; I showed from HCV docs that leases are memory-backed and raising limits risked RAM exhaustion. We used metrics (CPU, failures, lease counts, TTLs, churn), lowered auth TTL so leases expired faster, and resolved with data.
+
+Failure — Terraform module upgrade: missed a detail in a large plan; a Vault-related page broke in UAT. I owned the fix and learned that “plan passed” ≠ “change is safe.” I adopted a stricter checklist and tooling to surface risky changes in large plans.
+
+Strengths — Ownership on ambiguous problems (Vault migration end-to-end). Automation bias (Terraform/modules, onboarding minutes vs days). Cross-functional communication (security, platform, backend, ML).
+
+Weaknesses — Delegation: learning to hand off well-scoped work. Balancing depth vs speed: timeboxing, urgency, reversibility.
+
+Leadership / impact — PSP privileged access platform: drove integration of an LLM-powered recommendation engine (RAG on internal data) into access requests; built Spring Boot APIs and TypeScript UI integration; reduced manual review overhead at scale.
+
+Difficult feedback — Junior’s feature worked but wouldn’t scale; 1:1 with positives first, then questions (“10x traffic?”); they refactored to production quality and asked for earlier feedback.
+
+Why leaving (structure) — Acknowledge what you learned; describe growth ceiling without trashing employer; pivot to what you want next and why this company fits.

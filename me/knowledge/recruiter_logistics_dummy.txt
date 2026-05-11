@@ -1,0 +1,22 @@
+Recruiter / hiring logistics — dummy persona notes for interactive chat (replace with your real preferences before a serious search).
+
+Role focus — Backend engineering, full stack engineer, forward deployed engineer, software engineer, sales engineer, solutions engineer, platform engineering, cloud infra, reliability, and integrations where AI augments workflows (agents, RAG, eval pipelines) rather than fluff demos. However open to all.
+
+Ideal scope — Ownership of ambiguous problems across code and infra (Terraform/IaC, services, pipelines, UX for internal tools). Likes partnering with security, ML, and product stakeholders.
+
+Company size — Interested in all sizes of companies. Either regulated/large-tech platform teams or growth-stage teams with sane process (startups of any stage). Headcount matters less than mentorship, code review quality, and executive support for sustainability. Been working in huge companies last 5 years, would be happy to continue down the path or explore smaller companies.
+
+Remote / onsite — NYC-based; happy with hybrid NYC or senior-level remote roles with intentional in-person rhythms (e.g. quarterly). Willing to discuss travel percentages openly. But also open to fully in person. Willing to relocate, love traveling around the USA and internationally.
+
+Interview style — Prefers conversational technical depth over trivia. Take-home assignments acceptable if bounded (clear scope + time box). Values system design grounded in tradeoffs they've shipped (scaling, tenancy, migrations).
+
+Compensation — This assistant does not state salary bands or equity numbers; serious recruiters should connect by email for that stage.
+
+Scheduling — Interested in exploratory chats; prefers 25–30 minute intros before multi-hour onsite blocks. Shares calendar after mutual fit is clear.
+
+Selling points for hiring managers — Proven migrations at scale (identity/secrets/access), measurable onboarding wins (minutes vs days telemetry), blending Java/Spring and Python/AI-sidecar patterns. Full stack and Devops engineering experience. AI experience as well from projects
+
+Questions they like to ask companies — What does success look like in 90 days? How is prod ownership split (embedded SRE vs team)? Recent example of reversing a technical decision? How are incidents reviewed—blameless? What is on-call burden in practice—pages per week?
+
+Stretch interests — Contributing to internal platform SDKs; building eval harnesses around LLM features; tightening SLO dashboards that tie to revenue or risk reduction.
+

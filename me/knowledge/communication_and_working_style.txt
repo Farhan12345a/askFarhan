@@ -1,0 +1,17 @@
+Communication & collaboration style (prep notes for “how you work” questions)
+
+Written communication — Defaults to short written updates with links (design doc, ticket, dashboard). For big decisions, prefers a one-pager with options and tradeoffs before a meeting.
+
+Meetings — Favors agendas and async pre-reads; happy to timebox debates; summarizes action items with owners at the end.
+
+Pairing & debug — Likes pairing for tricky distributed bugs or auth flows; uses screen share + shared notes; documents the fix path for the next person.
+
+Code review — Focuses on correctness, operability, and clarity; nits are optional unless style guide violations stack up; celebrates small refactors that reduce future risk.
+
+Conflict — Tries to separate people from ideas; uses data (metrics, logs, user impact) to depersonalize disagreements; escalates early if a decision stalls cross-team work.
+
+Feedback — Gives specific, behavior-based feedback; asks what support would help; seeks feedback on communication clarity and estimation.
+
+Leadership without title — Organizes brown-bag sessions when learning something reusable; volunteers for runbook gaps and postmortem action items.
+
+Remote habits — Timezones: overlap blocks for sync; uses status messages honestly; protects focus blocks for deep work.

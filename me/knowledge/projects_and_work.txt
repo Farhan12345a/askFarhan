@@ -1,0 +1,15 @@
+Work and projects detail (source: personal prep doc)
+
+HCVaaS / HashiCorp Vault — Managed service for JPMC teams to order and manage Vault clusters. Foundation for securely accessing secrets (certs, passwords, tokens). Team runs HashiCorp license, maintenance, upgrades.
+
+Deployment — Vault on RHEL VMs in NA datacenters; clusters are Primary (read/write), Performance (read replicas), DR (active-standby). Primary replicates to Performance and DR. HCVAAS Transit Engine stores unsealed keys for auto-unseal. Local and global load balancers. Data on each node, RAFT replication. Auth: IDAnywhere (IDA token exchanged for Vault token). Monitoring: Dynatrace (AWS), Datadog (on-prem). Horizontal scale as customers grow.
+
+Control plane — DR/Performance failover, rekey, snapshot restore, root key generation (time-limited emergency admin).
+
+Docker/Kubernetes — Control-plane microservices as Docker images, deployed on Kubernetes. 50+ clusters because each customer Vault cluster is isolated; footprint grows with onboarded teams.
+
+PSP — Web UI to Enterprise Vault (CyberArk EPV): passwordless sessions to targets and break-glass password retrieval with reason codes. LLM/RAG recommendation engine for access requests grounded in role, team, peer access; reduced reviewer time. Role: platform integration with ML team — APIs (Spring Boot) and TypeScript UI.
+
+John Deere — Real-time telemetry (engine, GPS, fuel, hydraulics) from many machines via Akka pipelines, AWS Kinesis, S3. Lead: architecture, Terraform, pipeline code, ML integration. Anomaly detection on time-series in S3; improved MTTD vs rule-based thresholds; predictive maintenance alerts.
+
+Startup Valuation Estimator (project) — Python multi-agent system: Scanner, Specialist, Frontier, Ensemble, Messaging, Planning agents; valuations via RAG with ChromaDB; Modal for specialist model; Gradio UI. High-gap opportunities when AI valuation exceeds reported by ~30%+ configurable. Planning agent uses tool-calling loop for orchestration. MAPE vs reported valuations for accuracy.
